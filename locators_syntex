@@ -1,0 +1,43 @@
+locators
+------------------------------------------------------------------------
+cssSelector:
+tagname#id
+tagnam[attribute=value]
+tagname.class
+tagname.class[attribute=value]
+ ^ start with, $ end with, * contains
+ tagname[attribute^=value]
+ tagname[attribute$=value]
+ tagname[attribute*=value] *used for contains the attribute value
+ -------------------------------------------------------------------------
+ Xpath
+ //*[@attrubute=value]
+ //*[text()=value]
+ //*[contains(@attribute,'value')]
+ //*[contains(text(),'value')]
+ //*[@name='email' or @placeholder='abc']
+ //*[@name='email' and contains(@placeholder,'Business')]
+ //*[starts-with(@attribute,'value')]
+ (//*[xpath])[index value in digit]
+ chained xpath, here div should be any upper tagname
+ //div[contains(@class,'signUpWithEmail')]//input[@id='email']
+ ---------------------------------------------------
+ practice url
+https://accounts.lambdatest.com/register
+open https://accounts.lambdatest.com, click on signin, click on signup
+
+finding the userpassword field
+ //*[contains(@class,'for')]//following::div//input[@id='userpassword']")).sendKeys("1234");
+ 
+ https://www.zoho.com/crm/signup.html")
+ find password field with the help of create password tag
+//*[text()='Create Password']/following-sibling::input
+
+ find password field with the help of pwd eye  tag
+//*[@class="pwd_eye"]/preceding-sibling::input
+
+https://accounts.lambdatest.com/register
+//*[contains(@aria-labelledby,'sign_up_with_google_label')]/child::span
+
+ 
+ 

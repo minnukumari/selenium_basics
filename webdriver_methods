@@ -1,0 +1,4 @@
+webdriver methods
+driver.setProperty("webdriver.chome.driver", "location of the driver")
+JavascriptExecuter js= (JavaScriptExecuter)driver
+js.execteScript("scrollBy(0,5000)");
